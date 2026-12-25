@@ -1,6 +1,5 @@
 # Theme Selector
 
-<p align="center"><img src="icon.png" width="128" alt="Theme Selector icon"></p>
 
 A GTK3 theme selector for Cinnamon and XFCE: global themes, GTK, Cinnamon, XFWM4, icons, cursors, Qt,
 Openbox, Metacity and Unity, with search, thumbnails, live previews and downloads from opendesktop.org.
