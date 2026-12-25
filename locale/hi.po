@@ -1,0 +1,529 @@
+# Theme Selector - हिन्दी translation
+msgid ""
+msgstr ""
+"Project-Id-Version: theme-selector\n"
+"Language: hi\n"
+"X-Native-Name: हिन्दी\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: theme-selector.py:197
+msgid "Theme Selector"
+msgstr "थीम चयनकर्ता"
+
+#: theme-selector.py:198
+msgid "Browse, preview and apply desktop themes"
+msgstr "डेस्कटॉप थीम ब्राउज़ करें, पूर्वावलोकन देखें और लागू करें"
+
+#: theme-selector.py:1117
+msgid "No Openbox rc.xml found"
+msgstr "Openbox की rc.xml फ़ाइल नहीं मिली"
+
+#: theme-selector.py:1122
+msgid "Could not find the <theme> block in rc.xml"
+msgstr "rc.xml में <theme> ब्लॉक नहीं मिला"
+
+#: theme-selector.py:1191
+#, python-format
+msgid "Openbox theme: %s"
+msgstr "Openbox थीम: %s"
+
+#: theme-selector.py:1226
+msgid "Qt6 apps follow ~/.config/kdeglobals (colors, icons) through the KDE platform theme plugin. Install: sudo apt install plasma-integration"
+msgstr "Qt6 ऐप्स KDE के प्लेटफ़ॉर्म थीम प्लगइन के ज़रिए ~/.config/kdeglobals (रंग, आइकन) का पालन करते हैं। इंस्टॉल करें: sudo apt install plasma-integration"
+
+#: theme-selector.py:1227
+msgid "Install: sudo apt install kvantum qt5-style-kvantum qt6-style-kvantum (package names may vary by distro)"
+msgstr "इंस्टॉल करें: sudo apt install kvantum qt5-style-kvantum qt6-style-kvantum (पैकेज के नाम डिस्ट्रिब्यूशन के अनुसार अलग हो सकते हैं)"
+
+#: theme-selector.py:1229
+msgid "Install: sudo apt install qt6ct. Note: qt6ct only applies to Qt6 apps."
+msgstr "इंस्टॉल करें: sudo apt install qt6ct। ध्यान दें: qt6ct केवल Qt6 ऐप्स पर लागू होता है।"
+
+#: theme-selector.py:1230
+msgid "Install: sudo apt install qt5ct. Note: qt5ct only applies to Qt5 apps."
+msgstr "इंस्टॉल करें: sudo apt install qt5ct। ध्यान दें: qt5ct केवल Qt5 ऐप्स पर लागू होता है।"
+
+#: theme-selector.py:1231
+msgid "Union is KDE's newer Qt style; it needs a recent KDE Plasma 6 / Qt6 style plugin installed."
+msgstr "Union KDE की नई Qt शैली है; इसके लिए KDE Plasma 6 / Qt6 का हाल का शैली प्लगइन इंस्टॉल होना चाहिए।"
+
+#: theme-selector.py:1291
+#, python-format
+msgid "Qt method: %s"
+msgstr "Qt विधि: %s"
+
+#: theme-selector.py:1314
+msgid "Waiting for authorization to update /etc/environment..."
+msgstr "/etc/environment को अपडेट करने के लिए अनुमति की प्रतीक्षा है..."
+
+#: theme-selector.py:1315
+msgid "Log out and back in so every app picks up the new variables."
+msgstr "सभी ऐप्स नए वेरिएबल पाएँ, इसके लिए लॉग आउट करके दोबारा लॉग इन करें।"
+
+#: theme-selector.py:1324
+#, python-format
+msgid "Kvantum theme: %s"
+msgstr "Kvantum थीम: %s"
+
+#: theme-selector.py:1330
+#, python-format
+msgid "Color scheme not found: %s"
+msgstr "रंग योजना नहीं मिली: %s"
+
+#: theme-selector.py:1341
+#, python-format
+msgid "Color scheme: %s"
+msgstr "रंग योजना: %s"
+
+#: theme-selector.py:1372
+#, python-format
+msgid "Skipped %(kind)s: '%(name)s' is not installed"
+msgstr "%(kind)s छोड़ा गया: '%(name)s' इंस्टॉल नहीं है"
+
+#: theme-selector.py:1385
+#, python-format
+msgid "Global theme '%s' applied."
+msgstr "ग्लोबल थीम '%s' लागू की गई।"
+
+#: theme-selector.py:1401
+#, python-format
+msgid "A theme named '%s' already exists and was not created by Theme Selector."
+msgstr "'%s' नाम की थीम पहले से मौजूद है और उसे Theme Selector ने नहीं बनाया।"
+
+#: theme-selector.py:1624
+msgid "Download is too large"
+msgstr "डाउनलोड बहुत बड़ा है"
+
+#: theme-selector.py:1638
+msgid "Archive is too large"
+msgstr "आर्काइव बहुत बड़ा है"
+
+#: theme-selector.py:1642
+msgid "Unsafe path in archive"
+msgstr "आर्काइव में असुरक्षित पथ है"
+
+#: theme-selector.py:1687
+msgid "This file needs 'zstd' installed (sudo apt install zstd)"
+msgstr "इस फ़ाइल के लिए 'zstd' इंस्टॉल होना ज़रूरी है (sudo apt install zstd)"
+
+#: theme-selector.py:1690
+msgid "Could not decompress the file"
+msgstr "फ़ाइल को डीकंप्रेस नहीं किया जा सका"
+
+#: theme-selector.py:1695
+msgid "This file needs 7-Zip installed (sudo apt install 7zip)"
+msgstr "इस फ़ाइल के लिए 7-Zip इंस्टॉल होना ज़रूरी है (sudo apt install 7zip)"
+
+#: theme-selector.py:1697
+msgid "Could not extract the file"
+msgstr "फ़ाइल को एक्सट्रैक्ट नहीं किया जा सका"
+
+#: theme-selector.py:1699
+msgid "Unsupported file format"
+msgstr "असमर्थित फ़ाइल प्रारूप"
+
+#: theme-selector.py:1769
+msgid "No valid theme was found inside the download"
+msgstr "डाउनलोड के अंदर कोई मान्य थीम नहीं मिली"
+
+#: theme-selector.py:1927
+msgid "Nothing found."
+msgstr "कुछ नहीं मिला।"
+
+#: theme-selector.py:2073
+msgid "Zoom"
+msgstr "ज़ूम"
+
+#: theme-selector.py:2184
+msgid "Search themes..."
+msgstr "थीम खोजें..."
+
+#: theme-selector.py:2189
+msgid "Rescan installed themes"
+msgstr "इंस्टॉल की गई थीम दोबारा स्कैन करें"
+
+#: theme-selector.py:2195
+msgid "Thumbnail size"
+msgstr "थंबनेल का आकार"
+
+#: theme-selector.py:2208
+msgid "Get more..."
+msgstr "और पाएँ..."
+
+#: theme-selector.py:2209
+msgid "Browse and download themes from opendesktop.org"
+msgstr "opendesktop.org से थीम देखें और डाउनलोड करें"
+
+#: theme-selector.py:2221
+msgid "Apply"
+msgstr "लागू करें"
+
+#: theme-selector.py:2234
+#, python-format
+msgid "Selected: %s"
+msgstr "चुना गया: %s"
+
+#: theme-selector.py:2318
+msgid "Select an item first."
+msgstr "पहले कोई आइटम चुनें।"
+
+#: theme-selector.py:2329
+msgid "Global"
+msgstr "ग्लोबल"
+
+#: theme-selector.py:2330
+msgid "Save current look as global theme..."
+msgstr "वर्तमान रूप को ग्लोबल थीम के रूप में सहेजें..."
+
+#: theme-selector.py:2337
+msgid "QT"
+msgstr "QT"
+
+#: theme-selector.py:2341
+msgid "Qt theme is defined by:"
+msgstr "Qt थीम इसके द्वारा तय होती है:"
+
+#: theme-selector.py:2352
+msgid "Open Kvantum Manager"
+msgstr "Kvantum Manager खोलें"
+
+#: theme-selector.py:2363
+msgid "Keep the native style inside KDE Plasma sessions"
+msgstr "KDE Plasma सत्रों में मूल शैली बनाए रखें"
+
+#: theme-selector.py:2364
+msgid "Also write to /etc/environment (asks for your password; most compatible)"
+msgstr "/etc/environment में भी लिखें (पासवर्ड माँगेगा; सबसे अधिक संगत)"
+
+#: theme-selector.py:2365
+msgid "Sync the icon theme chosen in the Icons tab with kdeglobals / qt5ct / qt6ct"
+msgstr "आइकन टैब में चुनी गई आइकन थीम को kdeglobals / qt5ct / qt6ct के साथ सिंक करें"
+
+#: theme-selector.py:2398
+#, python-format
+msgid "Installed%s."
+msgstr "इंस्टॉल किया गया%s।"
+
+#: theme-selector.py:2401
+msgid "Not found. "
+msgstr "नहीं मिला। "
+
+#: theme-selector.py:2404
+#, python-format
+msgid "Open QT%sct Settings"
+msgstr "QT%sct की सेटिंग खोलें"
+
+#: theme-selector.py:2419
+#, python-format
+msgid "Method: %s (press Apply)"
+msgstr "विधि: %s (लागू करें दबाएँ)"
+
+#: theme-selector.py:2437
+msgid "/etc/environment updated."
+msgstr "/etc/environment अपडेट हो गया।"
+
+#: theme-selector.py:2437
+msgid "/etc/environment was not changed."
+msgstr "/etc/environment में कोई बदलाव नहीं किया गया।"
+
+#: theme-selector.py:2456
+msgid "Cursors"
+msgstr "कर्सर"
+
+#: theme-selector.py:2460
+msgid "Cursor size:"
+msgstr "कर्सर का आकार:"
+
+#: theme-selector.py:2500
+msgid "Save current look as global theme"
+msgstr "वर्तमान रूप को ग्लोबल थीम के रूप में सहेजें"
+
+#: theme-selector.py:2503
+msgid "Cancel"
+msgstr "रद्द करें"
+
+#: theme-selector.py:2504
+msgid "Save"
+msgstr "सहेजें"
+
+#: theme-selector.py:2512
+msgid "Theme name"
+msgstr "थीम का नाम"
+
+#: theme-selector.py:2513
+msgid "Name"
+msgstr "नाम"
+
+#: theme-selector.py:2515
+msgid "What should this theme contain?"
+msgstr "इस थीम में क्या शामिल होना चाहिए?"
+
+#: theme-selector.py:2519
+msgid "Icons"
+msgstr "आइकन"
+
+#: theme-selector.py:2538
+msgid "Preview image"
+msgstr "पूर्वावलोकन छवि"
+
+#: theme-selector.py:2549
+msgid "Drop an image here, choose a file or take a screenshot. Without one, a mockup is generated."
+msgstr "यहाँ कोई छवि छोड़ें, फ़ाइल चुनें या स्क्रीनशॉट लें। छवि के बिना एक मॉकअप बनाया जाएगा।"
+
+#: theme-selector.py:2553
+msgid "Take screenshot"
+msgstr "स्क्रीनशॉट लें"
+
+#: theme-selector.py:2555
+msgid "Choose image..."
+msgstr "छवि चुनें..."
+
+#: theme-selector.py:2589
+#, python-format
+msgid "Could not load image: %s"
+msgstr "छवि लोड नहीं हो सकी: %s"
+
+#: theme-selector.py:2597
+msgid "Choose image"
+msgstr "छवि चुनें"
+
+#: theme-selector.py:2598
+msgid "Open"
+msgstr "खोलें"
+
+#: theme-selector.py:2600
+msgid "Images"
+msgstr "छवियाँ"
+
+#: theme-selector.py:2620
+msgid "Could not capture the screen (install gnome-screenshot, scrot or grim)."
+msgstr "स्क्रीन कैप्चर नहीं हो सकी (gnome-screenshot, scrot या grim इंस्टॉल करें)।"
+
+#: theme-selector.py:2632
+msgid "Newest"
+msgstr "सबसे नए"
+
+#: theme-selector.py:2632
+msgid "Alphabetical"
+msgstr "वर्णानुक्रम"
+
+#: theme-selector.py:2632
+msgid "Highest rated"
+msgstr "सर्वाधिक रेटिंग वाले"
+
+#: theme-selector.py:2632
+msgid "Most downloads"
+msgstr "सर्वाधिक डाउनलोड"
+
+#: theme-selector.py:2655
+#, python-format
+msgid "by %s"
+msgstr "%s द्वारा"
+
+#: theme-selector.py:2668
+#, python-format
+msgid "%s downloads"
+msgstr "%s डाउनलोड"
+
+#: theme-selector.py:2670
+#, python-format
+msgid "score %s"
+msgstr "स्कोर %s"
+
+#: theme-selector.py:2672
+#, python-format
+msgid "updated %s"
+msgstr "%s को अपडेट किया गया"
+
+#: theme-selector.py:2688
+msgid "Open page"
+msgstr "पेज खोलें"
+
+#: theme-selector.py:2707
+msgid "Update"
+msgstr "अपडेट करें"
+
+#: theme-selector.py:2709
+msgid "Reinstall"
+msgstr "दोबारा इंस्टॉल करें"
+
+#: theme-selector.py:2730
+#, python-format
+msgid "Get more: %s"
+msgstr "और पाएँ: %s"
+
+#: theme-selector.py:2749
+#, python-format
+msgid "Contacting %s ..."
+msgstr "%s से कनेक्ट हो रहा है ..."
+
+#: theme-selector.py:2760
+msgid "Search on opendesktop.org..."
+msgstr "opendesktop.org पर खोजें..."
+
+#: theme-selector.py:2778
+msgid "Load more"
+msgstr "और लोड करें"
+
+#: theme-selector.py:2782
+msgid "Browse"
+msgstr "ब्राउज़ करें"
+
+#: theme-selector.py:2789
+#, python-format
+msgid "Could not reach the server: %s"
+msgstr "सर्वर तक नहीं पहुँचा जा सका: %s"
+
+#: theme-selector.py:2793
+#, python-format
+msgid "No matching category was found on the server for this tab. Available: %s. You can set the IDs by hand in ~/.config/theme-selector/config.json (ocs_categories)."
+msgstr "इस टैब के लिए सर्वर पर कोई मेल खाती श्रेणी नहीं मिली। उपलब्ध: %s। आप ~/.config/theme-selector/config.json (ocs_categories) में ID हाथ से सेट कर सकते हैं।"
+
+#: theme-selector.py:2813
+msgid "Searching..."
+msgstr "खोज रहे हैं..."
+
+#: theme-selector.py:2821
+#, python-format
+msgid "Search failed: %s"
+msgstr "खोज विफल रही: %s"
+
+#: theme-selector.py:2831
+#, python-format
+msgid "Showing %(a)d of %(b)d"
+msgstr "%(b)d में से %(a)d दिखाए जा रहे हैं"
+
+#: theme-selector.py:2838
+#, python-format
+msgid "Error: %s"
+msgstr "त्रुटि: %s"
+
+#: theme-selector.py:2841
+msgid "Choose a file to install"
+msgstr "इंस्टॉल करने के लिए फ़ाइल चुनें"
+
+#: theme-selector.py:2842
+msgid "Install"
+msgstr "इंस्टॉल करें"
+
+#: theme-selector.py:2845
+#, python-format
+msgid "'%s' has several downloads:"
+msgstr "'%s' के कई डाउनलोड हैं:"
+
+#: theme-selector.py:2864
+msgid "Item not found"
+msgstr "आइटम नहीं मिला"
+
+#: theme-selector.py:2867
+msgid "This item has no downloadable file."
+msgstr "इस आइटम में डाउनलोड करने योग्य कोई फ़ाइल नहीं है।"
+
+#: theme-selector.py:2875
+#, python-format
+msgid "Downloading %s ..."
+msgstr "%s डाउनलोड हो रहा है ..."
+
+#: theme-selector.py:2894
+msgid "Replace existing items?"
+msgstr "क्या मौजूदा आइटम बदलें?"
+
+#: theme-selector.py:2895
+#, python-format
+msgid "These already exist in %(dir)s and were not installed by Theme Selector:\n%(names)s"
+msgstr "ये पहले से %(dir)s में मौजूद हैं और इन्हें Theme Selector ने इंस्टॉल नहीं किया था:\n%(names)s"
+
+#: theme-selector.py:2902
+msgid "Installation cancelled."
+msgstr "इंस्टॉलेशन रद्द किया गया।"
+
+#: theme-selector.py:2904
+#, python-format
+msgid "Installing %s ..."
+msgstr "%s इंस्टॉल हो रहा है ..."
+
+#: theme-selector.py:2915
+#, python-format
+msgid "Installed %(name)s in %(dir)s"
+msgstr "%(name)s को %(dir)s में इंस्टॉल किया गया"
+
+#: theme-selector.py:2917
+#, python-format
+msgid "Installed: %s"
+msgstr "इंस्टॉल किया गया: %s"
+
+#: theme-selector.py:2932
+msgid "Update all"
+msgstr "सब अपडेट करें"
+
+#: theme-selector.py:2934
+msgid "Update selected"
+msgstr "चुने हुए अपडेट करें"
+
+#: theme-selector.py:2936
+msgid "Check again"
+msgstr "दोबारा जाँचें"
+
+#: theme-selector.py:2942
+msgid "Updates"
+msgstr "अपडेट"
+
+#: theme-selector.py:2981
+#, python-format
+msgid "Updates (%d)"
+msgstr "अपडेट (%d)"
+
+#: theme-selector.py:2997
+#, python-format
+msgid "Updated %(a)d of %(b)d items."
+msgstr "%(b)d में से %(a)d आइटम अपडेट किए गए।"
+
+#: theme-selector.py:3008
+#, python-format
+msgid "Updating %s ..."
+msgstr "%s अपडेट हो रहा है ..."
+
+#: theme-selector.py:3014
+#, python-format
+msgid "Error updating %(n)s: %(e)s"
+msgstr "%(n)s अपडेट करने में त्रुटि: %(e)s"
+
+#: theme-selector.py:3019
+#, python-format
+msgid "Skipped %s: the new version conflicts with an existing item."
+msgstr "%s छोड़ा गया: नया संस्करण किसी मौजूदा आइटम से टकराता है।"
+
+#: theme-selector.py:3051
+msgid "Double-click a theme (or press Apply) to use it."
+msgstr "किसी थीम का उपयोग करने के लिए उस पर डबल-क्लिक करें (या लागू करें दबाएँ)।"
+
+#: theme-selector.py:3087
+msgid "Language:"
+msgstr "भाषा:"
+
+#: theme-selector.py:3088
+msgid "System language (automatic)"
+msgstr "सिस्टम की भाषा (स्वचालित)"
+
+#: theme-selector.py:3102
+msgid "Restart now to apply the new language?"
+msgstr "नई भाषा लागू करने के लिए अभी रीस्टार्ट करें?"
+
+#: theme-selector.py:3137
+msgid "Nothing to apply."
+msgstr "लागू करने के लिए कुछ नहीं है।"
+
+#: theme-selector.py:3148
+msgid "Themes rescanned."
+msgstr "थीम दोबारा स्कैन की गईं।"
+
+#: theme-selector.py:3186
+msgid "Please type a name for the theme."
+msgstr "कृपया थीम के लिए एक नाम लिखें।"
+
+#: theme-selector.py:3196
+#, python-format
+msgid "Saved global theme '%s' in ~/.themes"
+msgstr "ग्लोबल थीम '%s' को ~/.themes में सहेजा गया"

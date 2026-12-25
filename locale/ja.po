@@ -1,0 +1,529 @@
+# Theme Selector - 日本語 translation
+msgid ""
+msgstr ""
+"Project-Id-Version: theme-selector\n"
+"Language: ja\n"
+"X-Native-Name: 日本語\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: theme-selector.py:197
+msgid "Theme Selector"
+msgstr "テーマセレクター"
+
+#: theme-selector.py:198
+msgid "Browse, preview and apply desktop themes"
+msgstr "デスクトップテーマの閲覧・プレビュー・適用"
+
+#: theme-selector.py:1117
+msgid "No Openbox rc.xml found"
+msgstr "Openbox の rc.xml が見つかりません"
+
+#: theme-selector.py:1122
+msgid "Could not find the <theme> block in rc.xml"
+msgstr "rc.xml に <theme> ブロックが見つかりませんでした"
+
+#: theme-selector.py:1191
+#, python-format
+msgid "Openbox theme: %s"
+msgstr "Openbox テーマ: %s"
+
+#: theme-selector.py:1226
+msgid "Qt6 apps follow ~/.config/kdeglobals (colors, icons) through the KDE platform theme plugin. Install: sudo apt install plasma-integration"
+msgstr "Qt6 アプリは KDE のプラットフォームテーマプラグインを通じて ~/.config/kdeglobals（色・アイコン）に従います。インストール: sudo apt install plasma-integration"
+
+#: theme-selector.py:1227
+msgid "Install: sudo apt install kvantum qt5-style-kvantum qt6-style-kvantum (package names may vary by distro)"
+msgstr "インストール: sudo apt install kvantum qt5-style-kvantum qt6-style-kvantum（パッケージ名はディストリビューションによって異なる場合があります）"
+
+#: theme-selector.py:1229
+msgid "Install: sudo apt install qt6ct. Note: qt6ct only applies to Qt6 apps."
+msgstr "インストール: sudo apt install qt6ct。注意: qt6ct は Qt6 アプリにのみ適用されます。"
+
+#: theme-selector.py:1230
+msgid "Install: sudo apt install qt5ct. Note: qt5ct only applies to Qt5 apps."
+msgstr "インストール: sudo apt install qt5ct。注意: qt5ct は Qt5 アプリにのみ適用されます。"
+
+#: theme-selector.py:1231
+msgid "Union is KDE's newer Qt style; it needs a recent KDE Plasma 6 / Qt6 style plugin installed."
+msgstr "Union は KDE の新しい Qt スタイルです。最近の KDE Plasma 6 / Qt6 スタイルプラグインのインストールが必要です。"
+
+#: theme-selector.py:1291
+#, python-format
+msgid "Qt method: %s"
+msgstr "Qt の方式: %s"
+
+#: theme-selector.py:1314
+msgid "Waiting for authorization to update /etc/environment..."
+msgstr "/etc/environment を更新するための認証を待っています..."
+
+#: theme-selector.py:1315
+msgid "Log out and back in so every app picks up the new variables."
+msgstr "すべてのアプリが新しい環境変数を取得するには、ログアウトして再ログインしてください。"
+
+#: theme-selector.py:1324
+#, python-format
+msgid "Kvantum theme: %s"
+msgstr "Kvantum テーマ: %s"
+
+#: theme-selector.py:1330
+#, python-format
+msgid "Color scheme not found: %s"
+msgstr "カラースキームが見つかりません: %s"
+
+#: theme-selector.py:1341
+#, python-format
+msgid "Color scheme: %s"
+msgstr "カラースキーム: %s"
+
+#: theme-selector.py:1372
+#, python-format
+msgid "Skipped %(kind)s: '%(name)s' is not installed"
+msgstr "%(kind)s をスキップしました: 「%(name)s」はインストールされていません"
+
+#: theme-selector.py:1385
+#, python-format
+msgid "Global theme '%s' applied."
+msgstr "グローバルテーマ「%s」を適用しました。"
+
+#: theme-selector.py:1401
+#, python-format
+msgid "A theme named '%s' already exists and was not created by Theme Selector."
+msgstr "「%s」という名前のテーマは既に存在し、Theme Selector で作成されたものではありません。"
+
+#: theme-selector.py:1624
+msgid "Download is too large"
+msgstr "ダウンロードが大きすぎます"
+
+#: theme-selector.py:1638
+msgid "Archive is too large"
+msgstr "アーカイブが大きすぎます"
+
+#: theme-selector.py:1642
+msgid "Unsafe path in archive"
+msgstr "アーカイブ内に安全でないパスがあります"
+
+#: theme-selector.py:1687
+msgid "This file needs 'zstd' installed (sudo apt install zstd)"
+msgstr "このファイルには 'zstd' が必要です (sudo apt install zstd)"
+
+#: theme-selector.py:1690
+msgid "Could not decompress the file"
+msgstr "ファイルを展開できませんでした"
+
+#: theme-selector.py:1695
+msgid "This file needs 7-Zip installed (sudo apt install 7zip)"
+msgstr "このファイルには 7-Zip が必要です (sudo apt install 7zip)"
+
+#: theme-selector.py:1697
+msgid "Could not extract the file"
+msgstr "ファイルを抽出できませんでした"
+
+#: theme-selector.py:1699
+msgid "Unsupported file format"
+msgstr "サポートされていないファイル形式です"
+
+#: theme-selector.py:1769
+msgid "No valid theme was found inside the download"
+msgstr "ダウンロード内に有効なテーマが見つかりませんでした"
+
+#: theme-selector.py:1927
+msgid "Nothing found."
+msgstr "何も見つかりませんでした。"
+
+#: theme-selector.py:2073
+msgid "Zoom"
+msgstr "拡大"
+
+#: theme-selector.py:2184
+msgid "Search themes..."
+msgstr "テーマを検索..."
+
+#: theme-selector.py:2189
+msgid "Rescan installed themes"
+msgstr "インストール済みのテーマを再スキャン"
+
+#: theme-selector.py:2195
+msgid "Thumbnail size"
+msgstr "サムネイルのサイズ"
+
+#: theme-selector.py:2208
+msgid "Get more..."
+msgstr "さらに取得..."
+
+#: theme-selector.py:2209
+msgid "Browse and download themes from opendesktop.org"
+msgstr "opendesktop.org のテーマを閲覧してダウンロード"
+
+#: theme-selector.py:2221
+msgid "Apply"
+msgstr "適用"
+
+#: theme-selector.py:2234
+#, python-format
+msgid "Selected: %s"
+msgstr "選択中: %s"
+
+#: theme-selector.py:2318
+msgid "Select an item first."
+msgstr "先に項目を選択してください。"
+
+#: theme-selector.py:2329
+msgid "Global"
+msgstr "グローバル"
+
+#: theme-selector.py:2330
+msgid "Save current look as global theme..."
+msgstr "現在の外観をグローバルテーマとして保存..."
+
+#: theme-selector.py:2337
+msgid "QT"
+msgstr "QT"
+
+#: theme-selector.py:2341
+msgid "Qt theme is defined by:"
+msgstr "Qt テーマの指定方法:"
+
+#: theme-selector.py:2352
+msgid "Open Kvantum Manager"
+msgstr "Kvantum Manager を開く"
+
+#: theme-selector.py:2363
+msgid "Keep the native style inside KDE Plasma sessions"
+msgstr "KDE Plasma セッションではネイティブのスタイルを維持する"
+
+#: theme-selector.py:2364
+msgid "Also write to /etc/environment (asks for your password; most compatible)"
+msgstr "/etc/environment にも書き込む（パスワードが必要・互換性が最も高い）"
+
+#: theme-selector.py:2365
+msgid "Sync the icon theme chosen in the Icons tab with kdeglobals / qt5ct / qt6ct"
+msgstr "「アイコン」タブで選んだアイコンテーマを kdeglobals / qt5ct / qt6ct と同期する"
+
+#: theme-selector.py:2398
+#, python-format
+msgid "Installed%s."
+msgstr "インストール済み%s。"
+
+#: theme-selector.py:2401
+msgid "Not found. "
+msgstr "見つかりません。 "
+
+#: theme-selector.py:2404
+#, python-format
+msgid "Open QT%sct Settings"
+msgstr "QT%sct の設定を開く"
+
+#: theme-selector.py:2419
+#, python-format
+msgid "Method: %s (press Apply)"
+msgstr "方式: %s（「適用」を押してください）"
+
+#: theme-selector.py:2437
+msgid "/etc/environment updated."
+msgstr "/etc/environment を更新しました。"
+
+#: theme-selector.py:2437
+msgid "/etc/environment was not changed."
+msgstr "/etc/environment は変更されませんでした。"
+
+#: theme-selector.py:2456
+msgid "Cursors"
+msgstr "カーソル"
+
+#: theme-selector.py:2460
+msgid "Cursor size:"
+msgstr "カーソルのサイズ:"
+
+#: theme-selector.py:2500
+msgid "Save current look as global theme"
+msgstr "現在の外観をグローバルテーマとして保存"
+
+#: theme-selector.py:2503
+msgid "Cancel"
+msgstr "キャンセル"
+
+#: theme-selector.py:2504
+msgid "Save"
+msgstr "保存"
+
+#: theme-selector.py:2512
+msgid "Theme name"
+msgstr "テーマ名"
+
+#: theme-selector.py:2513
+msgid "Name"
+msgstr "名前"
+
+#: theme-selector.py:2515
+msgid "What should this theme contain?"
+msgstr "このテーマに含める内容は？"
+
+#: theme-selector.py:2519
+msgid "Icons"
+msgstr "アイコン"
+
+#: theme-selector.py:2538
+msgid "Preview image"
+msgstr "プレビュー画像"
+
+#: theme-selector.py:2549
+msgid "Drop an image here, choose a file or take a screenshot. Without one, a mockup is generated."
+msgstr "ここに画像をドロップするか、ファイルを選択、またはスクリーンショットを撮影してください。画像がない場合はモックアップが生成されます。"
+
+#: theme-selector.py:2553
+msgid "Take screenshot"
+msgstr "スクリーンショットを撮る"
+
+#: theme-selector.py:2555
+msgid "Choose image..."
+msgstr "画像を選択..."
+
+#: theme-selector.py:2589
+#, python-format
+msgid "Could not load image: %s"
+msgstr "画像を読み込めませんでした: %s"
+
+#: theme-selector.py:2597
+msgid "Choose image"
+msgstr "画像を選択"
+
+#: theme-selector.py:2598
+msgid "Open"
+msgstr "開く"
+
+#: theme-selector.py:2600
+msgid "Images"
+msgstr "画像"
+
+#: theme-selector.py:2620
+msgid "Could not capture the screen (install gnome-screenshot, scrot or grim)."
+msgstr "画面をキャプチャできませんでした（gnome-screenshot、scrot、grim のいずれかをインストールしてください）。"
+
+#: theme-selector.py:2632
+msgid "Newest"
+msgstr "新着順"
+
+#: theme-selector.py:2632
+msgid "Alphabetical"
+msgstr "アルファベット順"
+
+#: theme-selector.py:2632
+msgid "Highest rated"
+msgstr "評価の高い順"
+
+#: theme-selector.py:2632
+msgid "Most downloads"
+msgstr "ダウンロード数順"
+
+#: theme-selector.py:2655
+#, python-format
+msgid "by %s"
+msgstr "作者: %s"
+
+#: theme-selector.py:2668
+#, python-format
+msgid "%s downloads"
+msgstr "ダウンロード %s 回"
+
+#: theme-selector.py:2670
+#, python-format
+msgid "score %s"
+msgstr "評価 %s"
+
+#: theme-selector.py:2672
+#, python-format
+msgid "updated %s"
+msgstr "更新日 %s"
+
+#: theme-selector.py:2688
+msgid "Open page"
+msgstr "ページを開く"
+
+#: theme-selector.py:2707
+msgid "Update"
+msgstr "更新"
+
+#: theme-selector.py:2709
+msgid "Reinstall"
+msgstr "再インストール"
+
+#: theme-selector.py:2730
+#, python-format
+msgid "Get more: %s"
+msgstr "さらに取得: %s"
+
+#: theme-selector.py:2749
+#, python-format
+msgid "Contacting %s ..."
+msgstr "%s に接続中 ..."
+
+#: theme-selector.py:2760
+msgid "Search on opendesktop.org..."
+msgstr "opendesktop.org を検索..."
+
+#: theme-selector.py:2778
+msgid "Load more"
+msgstr "さらに読み込む"
+
+#: theme-selector.py:2782
+msgid "Browse"
+msgstr "参照"
+
+#: theme-selector.py:2789
+#, python-format
+msgid "Could not reach the server: %s"
+msgstr "サーバーに接続できませんでした: %s"
+
+#: theme-selector.py:2793
+#, python-format
+msgid "No matching category was found on the server for this tab. Available: %s. You can set the IDs by hand in ~/.config/theme-selector/config.json (ocs_categories)."
+msgstr "このタブに一致するカテゴリがサーバーで見つかりませんでした。利用可能: %s。~/.config/theme-selector/config.json (ocs_categories) で ID を手動設定できます。"
+
+#: theme-selector.py:2813
+msgid "Searching..."
+msgstr "検索中..."
+
+#: theme-selector.py:2821
+#, python-format
+msgid "Search failed: %s"
+msgstr "検索に失敗しました: %s"
+
+#: theme-selector.py:2831
+#, python-format
+msgid "Showing %(a)d of %(b)d"
+msgstr "%(b)d 件中 %(a)d 件を表示"
+
+#: theme-selector.py:2838
+#, python-format
+msgid "Error: %s"
+msgstr "エラー: %s"
+
+#: theme-selector.py:2841
+msgid "Choose a file to install"
+msgstr "インストールするファイルを選択"
+
+#: theme-selector.py:2842
+msgid "Install"
+msgstr "インストール"
+
+#: theme-selector.py:2845
+#, python-format
+msgid "'%s' has several downloads:"
+msgstr "「%s」には複数のダウンロードがあります:"
+
+#: theme-selector.py:2864
+msgid "Item not found"
+msgstr "項目が見つかりません"
+
+#: theme-selector.py:2867
+msgid "This item has no downloadable file."
+msgstr "この項目にはダウンロード可能なファイルがありません。"
+
+#: theme-selector.py:2875
+#, python-format
+msgid "Downloading %s ..."
+msgstr "%s をダウンロード中 ..."
+
+#: theme-selector.py:2894
+msgid "Replace existing items?"
+msgstr "既存の項目を置き換えますか？"
+
+#: theme-selector.py:2895
+#, python-format
+msgid "These already exist in %(dir)s and were not installed by Theme Selector:\n%(names)s"
+msgstr "以下は既に %(dir)s にあり、Theme Selector でインストールされたものではありません:\n%(names)s"
+
+#: theme-selector.py:2902
+msgid "Installation cancelled."
+msgstr "インストールをキャンセルしました。"
+
+#: theme-selector.py:2904
+#, python-format
+msgid "Installing %s ..."
+msgstr "%s をインストール中 ..."
+
+#: theme-selector.py:2915
+#, python-format
+msgid "Installed %(name)s in %(dir)s"
+msgstr "%(name)s を %(dir)s にインストールしました"
+
+#: theme-selector.py:2917
+#, python-format
+msgid "Installed: %s"
+msgstr "インストール済み: %s"
+
+#: theme-selector.py:2932
+msgid "Update all"
+msgstr "すべて更新"
+
+#: theme-selector.py:2934
+msgid "Update selected"
+msgstr "選択した項目を更新"
+
+#: theme-selector.py:2936
+msgid "Check again"
+msgstr "再確認"
+
+#: theme-selector.py:2942
+msgid "Updates"
+msgstr "更新"
+
+#: theme-selector.py:2981
+#, python-format
+msgid "Updates (%d)"
+msgstr "更新 (%d)"
+
+#: theme-selector.py:2997
+#, python-format
+msgid "Updated %(a)d of %(b)d items."
+msgstr "%(b)d 件中 %(a)d 件を更新しました。"
+
+#: theme-selector.py:3008
+#, python-format
+msgid "Updating %s ..."
+msgstr "%s を更新中 ..."
+
+#: theme-selector.py:3014
+#, python-format
+msgid "Error updating %(n)s: %(e)s"
+msgstr "%(n)s の更新中にエラー: %(e)s"
+
+#: theme-selector.py:3019
+#, python-format
+msgid "Skipped %s: the new version conflicts with an existing item."
+msgstr "%s をスキップしました: 新しいバージョンが既存の項目と競合しています。"
+
+#: theme-selector.py:3051
+msgid "Double-click a theme (or press Apply) to use it."
+msgstr "テーマをダブルクリックするか「適用」を押すと使用できます。"
+
+#: theme-selector.py:3087
+msgid "Language:"
+msgstr "言語:"
+
+#: theme-selector.py:3088
+msgid "System language (automatic)"
+msgstr "システムの言語（自動）"
+
+#: theme-selector.py:3102
+msgid "Restart now to apply the new language?"
+msgstr "新しい言語を適用するため、今すぐ再起動しますか？"
+
+#: theme-selector.py:3137
+msgid "Nothing to apply."
+msgstr "適用する項目がありません。"
+
+#: theme-selector.py:3148
+msgid "Themes rescanned."
+msgstr "テーマを再スキャンしました。"
+
+#: theme-selector.py:3186
+msgid "Please type a name for the theme."
+msgstr "テーマ名を入力してください。"
+
+#: theme-selector.py:3196
+#, python-format
+msgid "Saved global theme '%s' in ~/.themes"
+msgstr "グローバルテーマ「%s」を ~/.themes に保存しました"

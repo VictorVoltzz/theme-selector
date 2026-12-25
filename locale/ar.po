@@ -1,0 +1,529 @@
+# Theme Selector - العربية translation
+msgid ""
+msgstr ""
+"Project-Id-Version: theme-selector\n"
+"Language: ar\n"
+"X-Native-Name: العربية\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: theme-selector.py:197
+msgid "Theme Selector"
+msgstr "محدد السمات"
+
+#: theme-selector.py:198
+msgid "Browse, preview and apply desktop themes"
+msgstr "تصفّح سمات سطح المكتب وعاينها وطبّقها"
+
+#: theme-selector.py:1117
+msgid "No Openbox rc.xml found"
+msgstr "لم يتم العثور على ملف rc.xml الخاص بـ Openbox"
+
+#: theme-selector.py:1122
+msgid "Could not find the <theme> block in rc.xml"
+msgstr "تعذّر العثور على الكتلة <theme> في rc.xml"
+
+#: theme-selector.py:1191
+#, python-format
+msgid "Openbox theme: %s"
+msgstr "سمة Openbox: %s"
+
+#: theme-selector.py:1226
+msgid "Qt6 apps follow ~/.config/kdeglobals (colors, icons) through the KDE platform theme plugin. Install: sudo apt install plasma-integration"
+msgstr "تتبع تطبيقات Qt6 الملف ‎~/.config/kdeglobals‎ (الألوان والأيقونات) عبر إضافة سمة المنصة الخاصة بـ KDE. التثبيت: sudo apt install plasma-integration"
+
+#: theme-selector.py:1227
+msgid "Install: sudo apt install kvantum qt5-style-kvantum qt6-style-kvantum (package names may vary by distro)"
+msgstr "التثبيت: sudo apt install kvantum qt5-style-kvantum qt6-style-kvantum (قد تختلف أسماء الحزم حسب التوزيعة)"
+
+#: theme-selector.py:1229
+msgid "Install: sudo apt install qt6ct. Note: qt6ct only applies to Qt6 apps."
+msgstr "التثبيت: sudo apt install qt6ct. ملاحظة: qt6ct يعمل مع تطبيقات Qt6 فقط."
+
+#: theme-selector.py:1230
+msgid "Install: sudo apt install qt5ct. Note: qt5ct only applies to Qt5 apps."
+msgstr "التثبيت: sudo apt install qt5ct. ملاحظة: qt5ct يعمل مع تطبيقات Qt5 فقط."
+
+#: theme-selector.py:1231
+msgid "Union is KDE's newer Qt style; it needs a recent KDE Plasma 6 / Qt6 style plugin installed."
+msgstr "Union هو نمط Qt الأحدث من KDE؛ ويتطلب تثبيت إضافة نمط حديثة من KDE Plasma 6 / Qt6."
+
+#: theme-selector.py:1291
+#, python-format
+msgid "Qt method: %s"
+msgstr "طريقة Qt: %s"
+
+#: theme-selector.py:1314
+msgid "Waiting for authorization to update /etc/environment..."
+msgstr "بانتظار التفويض لتحديث /etc/environment..."
+
+#: theme-selector.py:1315
+msgid "Log out and back in so every app picks up the new variables."
+msgstr "سجّل الخروج ثم الدخول مجددًا لكي تحصل جميع التطبيقات على المتغيرات الجديدة."
+
+#: theme-selector.py:1324
+#, python-format
+msgid "Kvantum theme: %s"
+msgstr "سمة Kvantum: %s"
+
+#: theme-selector.py:1330
+#, python-format
+msgid "Color scheme not found: %s"
+msgstr "لم يتم العثور على نظام الألوان: %s"
+
+#: theme-selector.py:1341
+#, python-format
+msgid "Color scheme: %s"
+msgstr "نظام الألوان: %s"
+
+#: theme-selector.py:1372
+#, python-format
+msgid "Skipped %(kind)s: '%(name)s' is not installed"
+msgstr "تم تخطي %(kind)s: «%(name)s» غير مثبّت"
+
+#: theme-selector.py:1385
+#, python-format
+msgid "Global theme '%s' applied."
+msgstr "تم تطبيق السمة العامة «%s»."
+
+#: theme-selector.py:1401
+#, python-format
+msgid "A theme named '%s' already exists and was not created by Theme Selector."
+msgstr "توجد سمة باسم «%s» بالفعل ولم يُنشئها Theme Selector."
+
+#: theme-selector.py:1624
+msgid "Download is too large"
+msgstr "حجم التنزيل كبير جدًا"
+
+#: theme-selector.py:1638
+msgid "Archive is too large"
+msgstr "حجم الأرشيف كبير جدًا"
+
+#: theme-selector.py:1642
+msgid "Unsafe path in archive"
+msgstr "مسار غير آمن داخل الأرشيف"
+
+#: theme-selector.py:1687
+msgid "This file needs 'zstd' installed (sudo apt install zstd)"
+msgstr "يحتاج هذا الملف إلى تثبيت 'zstd' ‏(sudo apt install zstd)"
+
+#: theme-selector.py:1690
+msgid "Could not decompress the file"
+msgstr "تعذّر فك ضغط الملف"
+
+#: theme-selector.py:1695
+msgid "This file needs 7-Zip installed (sudo apt install 7zip)"
+msgstr "يحتاج هذا الملف إلى تثبيت 7-Zip ‏(sudo apt install 7zip)"
+
+#: theme-selector.py:1697
+msgid "Could not extract the file"
+msgstr "تعذّر استخراج الملف"
+
+#: theme-selector.py:1699
+msgid "Unsupported file format"
+msgstr "صيغة الملف غير مدعومة"
+
+#: theme-selector.py:1769
+msgid "No valid theme was found inside the download"
+msgstr "لم يتم العثور على سمة صالحة داخل التنزيل"
+
+#: theme-selector.py:1927
+msgid "Nothing found."
+msgstr "لا شيء."
+
+#: theme-selector.py:2073
+msgid "Zoom"
+msgstr "تكبير"
+
+#: theme-selector.py:2184
+msgid "Search themes..."
+msgstr "ابحث عن السمات..."
+
+#: theme-selector.py:2189
+msgid "Rescan installed themes"
+msgstr "إعادة فحص السمات المثبّتة"
+
+#: theme-selector.py:2195
+msgid "Thumbnail size"
+msgstr "حجم الصور المصغّرة"
+
+#: theme-selector.py:2208
+msgid "Get more..."
+msgstr "احصل على المزيد..."
+
+#: theme-selector.py:2209
+msgid "Browse and download themes from opendesktop.org"
+msgstr "تصفّح السمات وتنزيلها من opendesktop.org"
+
+#: theme-selector.py:2221
+msgid "Apply"
+msgstr "تطبيق"
+
+#: theme-selector.py:2234
+#, python-format
+msgid "Selected: %s"
+msgstr "المحدد: %s"
+
+#: theme-selector.py:2318
+msgid "Select an item first."
+msgstr "حدّد عنصرًا أولًا."
+
+#: theme-selector.py:2329
+msgid "Global"
+msgstr "عام"
+
+#: theme-selector.py:2330
+msgid "Save current look as global theme..."
+msgstr "حفظ المظهر الحالي كسمة عامة..."
+
+#: theme-selector.py:2337
+msgid "QT"
+msgstr "QT"
+
+#: theme-selector.py:2341
+msgid "Qt theme is defined by:"
+msgstr "يتم تحديد سمة Qt بواسطة:"
+
+#: theme-selector.py:2352
+msgid "Open Kvantum Manager"
+msgstr "فتح Kvantum Manager"
+
+#: theme-selector.py:2363
+msgid "Keep the native style inside KDE Plasma sessions"
+msgstr "الإبقاء على النمط الأصلي في جلسات KDE Plasma"
+
+#: theme-selector.py:2364
+msgid "Also write to /etc/environment (asks for your password; most compatible)"
+msgstr "الكتابة أيضًا في /etc/environment (يطلب كلمة المرور؛ الأكثر توافقًا)"
+
+#: theme-selector.py:2365
+msgid "Sync the icon theme chosen in the Icons tab with kdeglobals / qt5ct / qt6ct"
+msgstr "مزامنة سمة الأيقونات المختارة في تبويب الأيقونات مع kdeglobals / qt5ct / qt6ct"
+
+#: theme-selector.py:2398
+#, python-format
+msgid "Installed%s."
+msgstr "تم التثبيت%s."
+
+#: theme-selector.py:2401
+msgid "Not found. "
+msgstr "غير موجود. "
+
+#: theme-selector.py:2404
+#, python-format
+msgid "Open QT%sct Settings"
+msgstr "فتح إعدادات QT%sct"
+
+#: theme-selector.py:2419
+#, python-format
+msgid "Method: %s (press Apply)"
+msgstr "الطريقة: %s (اضغط تطبيق)"
+
+#: theme-selector.py:2437
+msgid "/etc/environment updated."
+msgstr "تم تحديث /etc/environment."
+
+#: theme-selector.py:2437
+msgid "/etc/environment was not changed."
+msgstr "لم يتم تغيير /etc/environment."
+
+#: theme-selector.py:2456
+msgid "Cursors"
+msgstr "المؤشرات"
+
+#: theme-selector.py:2460
+msgid "Cursor size:"
+msgstr "حجم المؤشر:"
+
+#: theme-selector.py:2500
+msgid "Save current look as global theme"
+msgstr "حفظ المظهر الحالي كسمة عامة"
+
+#: theme-selector.py:2503
+msgid "Cancel"
+msgstr "إلغاء"
+
+#: theme-selector.py:2504
+msgid "Save"
+msgstr "حفظ"
+
+#: theme-selector.py:2512
+msgid "Theme name"
+msgstr "اسم السمة"
+
+#: theme-selector.py:2513
+msgid "Name"
+msgstr "الاسم"
+
+#: theme-selector.py:2515
+msgid "What should this theme contain?"
+msgstr "ماذا يجب أن تتضمن هذه السمة؟"
+
+#: theme-selector.py:2519
+msgid "Icons"
+msgstr "الأيقونات"
+
+#: theme-selector.py:2538
+msgid "Preview image"
+msgstr "صورة المعاينة"
+
+#: theme-selector.py:2549
+msgid "Drop an image here, choose a file or take a screenshot. Without one, a mockup is generated."
+msgstr "أسقِط صورة هنا أو اختر ملفًا أو التقط لقطة شاشة. بدون صورة سيتم إنشاء نموذج مرئي."
+
+#: theme-selector.py:2553
+msgid "Take screenshot"
+msgstr "التقاط لقطة شاشة"
+
+#: theme-selector.py:2555
+msgid "Choose image..."
+msgstr "اختيار صورة..."
+
+#: theme-selector.py:2589
+#, python-format
+msgid "Could not load image: %s"
+msgstr "تعذّر تحميل الصورة: %s"
+
+#: theme-selector.py:2597
+msgid "Choose image"
+msgstr "اختيار صورة"
+
+#: theme-selector.py:2598
+msgid "Open"
+msgstr "فتح"
+
+#: theme-selector.py:2600
+msgid "Images"
+msgstr "الصور"
+
+#: theme-selector.py:2620
+msgid "Could not capture the screen (install gnome-screenshot, scrot or grim)."
+msgstr "تعذّر التقاط الشاشة (ثبّت gnome-screenshot أو scrot أو grim)."
+
+#: theme-selector.py:2632
+msgid "Newest"
+msgstr "الأحدث"
+
+#: theme-selector.py:2632
+msgid "Alphabetical"
+msgstr "أبجديًا"
+
+#: theme-selector.py:2632
+msgid "Highest rated"
+msgstr "الأعلى تقييمًا"
+
+#: theme-selector.py:2632
+msgid "Most downloads"
+msgstr "الأكثر تنزيلًا"
+
+#: theme-selector.py:2655
+#, python-format
+msgid "by %s"
+msgstr "بواسطة %s"
+
+#: theme-selector.py:2668
+#, python-format
+msgid "%s downloads"
+msgstr "%s تنزيل"
+
+#: theme-selector.py:2670
+#, python-format
+msgid "score %s"
+msgstr "التقييم %s"
+
+#: theme-selector.py:2672
+#, python-format
+msgid "updated %s"
+msgstr "حُدّث في %s"
+
+#: theme-selector.py:2688
+msgid "Open page"
+msgstr "فتح الصفحة"
+
+#: theme-selector.py:2707
+msgid "Update"
+msgstr "تحديث"
+
+#: theme-selector.py:2709
+msgid "Reinstall"
+msgstr "إعادة التثبيت"
+
+#: theme-selector.py:2730
+#, python-format
+msgid "Get more: %s"
+msgstr "احصل على المزيد: %s"
+
+#: theme-selector.py:2749
+#, python-format
+msgid "Contacting %s ..."
+msgstr "جارٍ الاتصال بـ %s ..."
+
+#: theme-selector.py:2760
+msgid "Search on opendesktop.org..."
+msgstr "ابحث في opendesktop.org..."
+
+#: theme-selector.py:2778
+msgid "Load more"
+msgstr "تحميل المزيد"
+
+#: theme-selector.py:2782
+msgid "Browse"
+msgstr "تصفّح"
+
+#: theme-selector.py:2789
+#, python-format
+msgid "Could not reach the server: %s"
+msgstr "تعذّر الوصول إلى الخادم: %s"
+
+#: theme-selector.py:2793
+#, python-format
+msgid "No matching category was found on the server for this tab. Available: %s. You can set the IDs by hand in ~/.config/theme-selector/config.json (ocs_categories)."
+msgstr "لم يتم العثور على فئة مطابقة لهذا التبويب على الخادم. المتاح: %s. يمكنك ضبط المعرّفات يدويًا في ~/.config/theme-selector/config.json ‏(ocs_categories)."
+
+#: theme-selector.py:2813
+msgid "Searching..."
+msgstr "جارٍ البحث..."
+
+#: theme-selector.py:2821
+#, python-format
+msgid "Search failed: %s"
+msgstr "فشل البحث: %s"
+
+#: theme-selector.py:2831
+#, python-format
+msgid "Showing %(a)d of %(b)d"
+msgstr "عرض %(a)d من %(b)d"
+
+#: theme-selector.py:2838
+#, python-format
+msgid "Error: %s"
+msgstr "خطأ: %s"
+
+#: theme-selector.py:2841
+msgid "Choose a file to install"
+msgstr "اختر ملفًا للتثبيت"
+
+#: theme-selector.py:2842
+msgid "Install"
+msgstr "تثبيت"
+
+#: theme-selector.py:2845
+#, python-format
+msgid "'%s' has several downloads:"
+msgstr "«%s» لديه عدة تنزيلات:"
+
+#: theme-selector.py:2864
+msgid "Item not found"
+msgstr "لم يتم العثور على العنصر"
+
+#: theme-selector.py:2867
+msgid "This item has no downloadable file."
+msgstr "لا يحتوي هذا العنصر على ملف قابل للتنزيل."
+
+#: theme-selector.py:2875
+#, python-format
+msgid "Downloading %s ..."
+msgstr "جارٍ تنزيل %s ..."
+
+#: theme-selector.py:2894
+msgid "Replace existing items?"
+msgstr "هل تريد استبدال العناصر الموجودة؟"
+
+#: theme-selector.py:2895
+#, python-format
+msgid "These already exist in %(dir)s and were not installed by Theme Selector:\n%(names)s"
+msgstr "هذه العناصر موجودة بالفعل في %(dir)s ولم يُثبّتها Theme Selector:\n%(names)s"
+
+#: theme-selector.py:2902
+msgid "Installation cancelled."
+msgstr "أُلغي التثبيت."
+
+#: theme-selector.py:2904
+#, python-format
+msgid "Installing %s ..."
+msgstr "جارٍ تثبيت %s ..."
+
+#: theme-selector.py:2915
+#, python-format
+msgid "Installed %(name)s in %(dir)s"
+msgstr "تم تثبيت %(name)s في %(dir)s"
+
+#: theme-selector.py:2917
+#, python-format
+msgid "Installed: %s"
+msgstr "تم التثبيت: %s"
+
+#: theme-selector.py:2932
+msgid "Update all"
+msgstr "تحديث الكل"
+
+#: theme-selector.py:2934
+msgid "Update selected"
+msgstr "تحديث المحدد"
+
+#: theme-selector.py:2936
+msgid "Check again"
+msgstr "إعادة التحقق"
+
+#: theme-selector.py:2942
+msgid "Updates"
+msgstr "التحديثات"
+
+#: theme-selector.py:2981
+#, python-format
+msgid "Updates (%d)"
+msgstr "التحديثات (%d)"
+
+#: theme-selector.py:2997
+#, python-format
+msgid "Updated %(a)d of %(b)d items."
+msgstr "تم تحديث %(a)d من %(b)d عنصرًا."
+
+#: theme-selector.py:3008
+#, python-format
+msgid "Updating %s ..."
+msgstr "جارٍ تحديث %s ..."
+
+#: theme-selector.py:3014
+#, python-format
+msgid "Error updating %(n)s: %(e)s"
+msgstr "خطأ أثناء تحديث %(n)s: %(e)s"
+
+#: theme-selector.py:3019
+#, python-format
+msgid "Skipped %s: the new version conflicts with an existing item."
+msgstr "تم تخطي %s: الإصدار الجديد يتعارض مع عنصر موجود."
+
+#: theme-selector.py:3051
+msgid "Double-click a theme (or press Apply) to use it."
+msgstr "انقر نقرًا مزدوجًا على سمة (أو اضغط تطبيق) لاستخدامها."
+
+#: theme-selector.py:3087
+msgid "Language:"
+msgstr "اللغة:"
+
+#: theme-selector.py:3088
+msgid "System language (automatic)"
+msgstr "لغة النظام (تلقائي)"
+
+#: theme-selector.py:3102
+msgid "Restart now to apply the new language?"
+msgstr "هل تريد إعادة التشغيل الآن لتطبيق اللغة الجديدة؟"
+
+#: theme-selector.py:3137
+msgid "Nothing to apply."
+msgstr "لا شيء لتطبيقه."
+
+#: theme-selector.py:3148
+msgid "Themes rescanned."
+msgstr "تمت إعادة فحص السمات."
+
+#: theme-selector.py:3186
+msgid "Please type a name for the theme."
+msgstr "يرجى كتابة اسم للسمة."
+
+#: theme-selector.py:3196
+#, python-format
+msgid "Saved global theme '%s' in ~/.themes"
+msgstr "تم حفظ السمة العامة «%s» في ~/.themes"

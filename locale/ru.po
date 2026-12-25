@@ -1,0 +1,529 @@
+# Theme Selector - Русский translation
+msgid ""
+msgstr ""
+"Project-Id-Version: theme-selector\n"
+"Language: ru\n"
+"X-Native-Name: Русский\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: theme-selector.py:197
+msgid "Theme Selector"
+msgstr "Выбор тем"
+
+#: theme-selector.py:198
+msgid "Browse, preview and apply desktop themes"
+msgstr "Просмотр, предпросмотр и применение тем рабочего стола"
+
+#: theme-selector.py:1117
+msgid "No Openbox rc.xml found"
+msgstr "Файл rc.xml для Openbox не найден"
+
+#: theme-selector.py:1122
+msgid "Could not find the <theme> block in rc.xml"
+msgstr "Не удалось найти блок <theme> в rc.xml"
+
+#: theme-selector.py:1191
+#, python-format
+msgid "Openbox theme: %s"
+msgstr "Тема Openbox: %s"
+
+#: theme-selector.py:1226
+msgid "Qt6 apps follow ~/.config/kdeglobals (colors, icons) through the KDE platform theme plugin. Install: sudo apt install plasma-integration"
+msgstr "Приложения Qt6 используют ~/.config/kdeglobals (цвета, значки) через плагин платформенной темы KDE. Установка: sudo apt install plasma-integration"
+
+#: theme-selector.py:1227
+msgid "Install: sudo apt install kvantum qt5-style-kvantum qt6-style-kvantum (package names may vary by distro)"
+msgstr "Установка: sudo apt install kvantum qt5-style-kvantum qt6-style-kvantum (названия пакетов могут отличаться в зависимости от дистрибутива)"
+
+#: theme-selector.py:1229
+msgid "Install: sudo apt install qt6ct. Note: qt6ct only applies to Qt6 apps."
+msgstr "Установка: sudo apt install qt6ct. Примечание: qt6ct действует только на приложения Qt6."
+
+#: theme-selector.py:1230
+msgid "Install: sudo apt install qt5ct. Note: qt5ct only applies to Qt5 apps."
+msgstr "Установка: sudo apt install qt5ct. Примечание: qt5ct действует только на приложения Qt5."
+
+#: theme-selector.py:1231
+msgid "Union is KDE's newer Qt style; it needs a recent KDE Plasma 6 / Qt6 style plugin installed."
+msgstr "Union — новый стиль Qt от KDE; требуется установленный свежий плагин стиля KDE Plasma 6 / Qt6."
+
+#: theme-selector.py:1291
+#, python-format
+msgid "Qt method: %s"
+msgstr "Метод Qt: %s"
+
+#: theme-selector.py:1314
+msgid "Waiting for authorization to update /etc/environment..."
+msgstr "Ожидание авторизации для обновления /etc/environment..."
+
+#: theme-selector.py:1315
+msgid "Log out and back in so every app picks up the new variables."
+msgstr "Выйдите из сеанса и войдите снова, чтобы все приложения получили новые переменные."
+
+#: theme-selector.py:1324
+#, python-format
+msgid "Kvantum theme: %s"
+msgstr "Тема Kvantum: %s"
+
+#: theme-selector.py:1330
+#, python-format
+msgid "Color scheme not found: %s"
+msgstr "Цветовая схема не найдена: %s"
+
+#: theme-selector.py:1341
+#, python-format
+msgid "Color scheme: %s"
+msgstr "Цветовая схема: %s"
+
+#: theme-selector.py:1372
+#, python-format
+msgid "Skipped %(kind)s: '%(name)s' is not installed"
+msgstr "Пропущено (%(kind)s): «%(name)s» не установлена"
+
+#: theme-selector.py:1385
+#, python-format
+msgid "Global theme '%s' applied."
+msgstr "Глобальная тема «%s» применена."
+
+#: theme-selector.py:1401
+#, python-format
+msgid "A theme named '%s' already exists and was not created by Theme Selector."
+msgstr "Тема с именем «%s» уже существует и была создана не в Theme Selector."
+
+#: theme-selector.py:1624
+msgid "Download is too large"
+msgstr "Загрузка слишком большая"
+
+#: theme-selector.py:1638
+msgid "Archive is too large"
+msgstr "Архив слишком большой"
+
+#: theme-selector.py:1642
+msgid "Unsafe path in archive"
+msgstr "Небезопасный путь в архиве"
+
+#: theme-selector.py:1687
+msgid "This file needs 'zstd' installed (sudo apt install zstd)"
+msgstr "Для этого файла нужен 'zstd' (sudo apt install zstd)"
+
+#: theme-selector.py:1690
+msgid "Could not decompress the file"
+msgstr "Не удалось распаковать файл"
+
+#: theme-selector.py:1695
+msgid "This file needs 7-Zip installed (sudo apt install 7zip)"
+msgstr "Для этого файла нужен 7-Zip (sudo apt install 7zip)"
+
+#: theme-selector.py:1697
+msgid "Could not extract the file"
+msgstr "Не удалось извлечь файл"
+
+#: theme-selector.py:1699
+msgid "Unsupported file format"
+msgstr "Неподдерживаемый формат файла"
+
+#: theme-selector.py:1769
+msgid "No valid theme was found inside the download"
+msgstr "В загруженном файле не найдено подходящих тем"
+
+#: theme-selector.py:1927
+msgid "Nothing found."
+msgstr "Ничего не найдено."
+
+#: theme-selector.py:2073
+msgid "Zoom"
+msgstr "Увеличить"
+
+#: theme-selector.py:2184
+msgid "Search themes..."
+msgstr "Поиск тем..."
+
+#: theme-selector.py:2189
+msgid "Rescan installed themes"
+msgstr "Пересканировать установленные темы"
+
+#: theme-selector.py:2195
+msgid "Thumbnail size"
+msgstr "Размер миниатюр"
+
+#: theme-selector.py:2208
+msgid "Get more..."
+msgstr "Получить ещё..."
+
+#: theme-selector.py:2209
+msgid "Browse and download themes from opendesktop.org"
+msgstr "Просмотр и загрузка тем с opendesktop.org"
+
+#: theme-selector.py:2221
+msgid "Apply"
+msgstr "Применить"
+
+#: theme-selector.py:2234
+#, python-format
+msgid "Selected: %s"
+msgstr "Выбрано: %s"
+
+#: theme-selector.py:2318
+msgid "Select an item first."
+msgstr "Сначала выберите элемент."
+
+#: theme-selector.py:2329
+msgid "Global"
+msgstr "Глобальные"
+
+#: theme-selector.py:2330
+msgid "Save current look as global theme..."
+msgstr "Сохранить текущий вид как глобальную тему..."
+
+#: theme-selector.py:2337
+msgid "QT"
+msgstr "QT"
+
+#: theme-selector.py:2341
+msgid "Qt theme is defined by:"
+msgstr "Тема Qt определяется через:"
+
+#: theme-selector.py:2352
+msgid "Open Kvantum Manager"
+msgstr "Открыть Kvantum Manager"
+
+#: theme-selector.py:2363
+msgid "Keep the native style inside KDE Plasma sessions"
+msgstr "Сохранять нативный стиль в сеансах KDE Plasma"
+
+#: theme-selector.py:2364
+msgid "Also write to /etc/environment (asks for your password; most compatible)"
+msgstr "Также записать в /etc/environment (потребуется пароль; наиболее совместимо)"
+
+#: theme-selector.py:2365
+msgid "Sync the icon theme chosen in the Icons tab with kdeglobals / qt5ct / qt6ct"
+msgstr "Синхронизировать тему значков, выбранную на вкладке «Значки», с kdeglobals / qt5ct / qt6ct"
+
+#: theme-selector.py:2398
+#, python-format
+msgid "Installed%s."
+msgstr "Установлено%s."
+
+#: theme-selector.py:2401
+msgid "Not found. "
+msgstr "Не найдено. "
+
+#: theme-selector.py:2404
+#, python-format
+msgid "Open QT%sct Settings"
+msgstr "Открыть настройки QT%sct"
+
+#: theme-selector.py:2419
+#, python-format
+msgid "Method: %s (press Apply)"
+msgstr "Метод: %s (нажмите «Применить»)"
+
+#: theme-selector.py:2437
+msgid "/etc/environment updated."
+msgstr "/etc/environment обновлён."
+
+#: theme-selector.py:2437
+msgid "/etc/environment was not changed."
+msgstr "/etc/environment не был изменён."
+
+#: theme-selector.py:2456
+msgid "Cursors"
+msgstr "Курсоры"
+
+#: theme-selector.py:2460
+msgid "Cursor size:"
+msgstr "Размер курсора:"
+
+#: theme-selector.py:2500
+msgid "Save current look as global theme"
+msgstr "Сохранить текущий вид как глобальную тему"
+
+#: theme-selector.py:2503
+msgid "Cancel"
+msgstr "Отмена"
+
+#: theme-selector.py:2504
+msgid "Save"
+msgstr "Сохранить"
+
+#: theme-selector.py:2512
+msgid "Theme name"
+msgstr "Название темы"
+
+#: theme-selector.py:2513
+msgid "Name"
+msgstr "Название"
+
+#: theme-selector.py:2515
+msgid "What should this theme contain?"
+msgstr "Что должна содержать эта тема?"
+
+#: theme-selector.py:2519
+msgid "Icons"
+msgstr "Значки"
+
+#: theme-selector.py:2538
+msgid "Preview image"
+msgstr "Изображение предпросмотра"
+
+#: theme-selector.py:2549
+msgid "Drop an image here, choose a file or take a screenshot. Without one, a mockup is generated."
+msgstr "Перетащите сюда изображение, выберите файл или сделайте снимок экрана. Без изображения будет создан макет."
+
+#: theme-selector.py:2553
+msgid "Take screenshot"
+msgstr "Сделать снимок экрана"
+
+#: theme-selector.py:2555
+msgid "Choose image..."
+msgstr "Выбрать изображение..."
+
+#: theme-selector.py:2589
+#, python-format
+msgid "Could not load image: %s"
+msgstr "Не удалось загрузить изображение: %s"
+
+#: theme-selector.py:2597
+msgid "Choose image"
+msgstr "Выбор изображения"
+
+#: theme-selector.py:2598
+msgid "Open"
+msgstr "Открыть"
+
+#: theme-selector.py:2600
+msgid "Images"
+msgstr "Изображения"
+
+#: theme-selector.py:2620
+msgid "Could not capture the screen (install gnome-screenshot, scrot or grim)."
+msgstr "Не удалось сделать снимок экрана (установите gnome-screenshot, scrot или grim)."
+
+#: theme-selector.py:2632
+msgid "Newest"
+msgstr "Новые"
+
+#: theme-selector.py:2632
+msgid "Alphabetical"
+msgstr "По алфавиту"
+
+#: theme-selector.py:2632
+msgid "Highest rated"
+msgstr "С высоким рейтингом"
+
+#: theme-selector.py:2632
+msgid "Most downloads"
+msgstr "Самые загружаемые"
+
+#: theme-selector.py:2655
+#, python-format
+msgid "by %s"
+msgstr "автор: %s"
+
+#: theme-selector.py:2668
+#, python-format
+msgid "%s downloads"
+msgstr "загрузок: %s"
+
+#: theme-selector.py:2670
+#, python-format
+msgid "score %s"
+msgstr "оценка %s"
+
+#: theme-selector.py:2672
+#, python-format
+msgid "updated %s"
+msgstr "обновлено %s"
+
+#: theme-selector.py:2688
+msgid "Open page"
+msgstr "Открыть страницу"
+
+#: theme-selector.py:2707
+msgid "Update"
+msgstr "Обновить"
+
+#: theme-selector.py:2709
+msgid "Reinstall"
+msgstr "Переустановить"
+
+#: theme-selector.py:2730
+#, python-format
+msgid "Get more: %s"
+msgstr "Получить ещё: %s"
+
+#: theme-selector.py:2749
+#, python-format
+msgid "Contacting %s ..."
+msgstr "Подключение к %s ..."
+
+#: theme-selector.py:2760
+msgid "Search on opendesktop.org..."
+msgstr "Поиск на opendesktop.org..."
+
+#: theme-selector.py:2778
+msgid "Load more"
+msgstr "Загрузить ещё"
+
+#: theme-selector.py:2782
+msgid "Browse"
+msgstr "Обзор"
+
+#: theme-selector.py:2789
+#, python-format
+msgid "Could not reach the server: %s"
+msgstr "Не удалось связаться с сервером: %s"
+
+#: theme-selector.py:2793
+#, python-format
+msgid "No matching category was found on the server for this tab. Available: %s. You can set the IDs by hand in ~/.config/theme-selector/config.json (ocs_categories)."
+msgstr "На сервере не найдено подходящих категорий для этой вкладки. Доступны: %s. Идентификаторы можно задать вручную в ~/.config/theme-selector/config.json (ocs_categories)."
+
+#: theme-selector.py:2813
+msgid "Searching..."
+msgstr "Поиск..."
+
+#: theme-selector.py:2821
+#, python-format
+msgid "Search failed: %s"
+msgstr "Ошибка поиска: %s"
+
+#: theme-selector.py:2831
+#, python-format
+msgid "Showing %(a)d of %(b)d"
+msgstr "Показано %(a)d из %(b)d"
+
+#: theme-selector.py:2838
+#, python-format
+msgid "Error: %s"
+msgstr "Ошибка: %s"
+
+#: theme-selector.py:2841
+msgid "Choose a file to install"
+msgstr "Выберите файл для установки"
+
+#: theme-selector.py:2842
+msgid "Install"
+msgstr "Установить"
+
+#: theme-selector.py:2845
+#, python-format
+msgid "'%s' has several downloads:"
+msgstr "У «%s» несколько файлов для загрузки:"
+
+#: theme-selector.py:2864
+msgid "Item not found"
+msgstr "Элемент не найден"
+
+#: theme-selector.py:2867
+msgid "This item has no downloadable file."
+msgstr "У этого элемента нет файла для загрузки."
+
+#: theme-selector.py:2875
+#, python-format
+msgid "Downloading %s ..."
+msgstr "Загрузка %s ..."
+
+#: theme-selector.py:2894
+msgid "Replace existing items?"
+msgstr "Заменить существующие элементы?"
+
+#: theme-selector.py:2895
+#, python-format
+msgid "These already exist in %(dir)s and were not installed by Theme Selector:\n%(names)s"
+msgstr "Эти элементы уже есть в %(dir)s и были установлены не через Theme Selector:\n%(names)s"
+
+#: theme-selector.py:2902
+msgid "Installation cancelled."
+msgstr "Установка отменена."
+
+#: theme-selector.py:2904
+#, python-format
+msgid "Installing %s ..."
+msgstr "Установка %s ..."
+
+#: theme-selector.py:2915
+#, python-format
+msgid "Installed %(name)s in %(dir)s"
+msgstr "%(name)s установлено в %(dir)s"
+
+#: theme-selector.py:2917
+#, python-format
+msgid "Installed: %s"
+msgstr "Установлено: %s"
+
+#: theme-selector.py:2932
+msgid "Update all"
+msgstr "Обновить всё"
+
+#: theme-selector.py:2934
+msgid "Update selected"
+msgstr "Обновить выбранные"
+
+#: theme-selector.py:2936
+msgid "Check again"
+msgstr "Проверить снова"
+
+#: theme-selector.py:2942
+msgid "Updates"
+msgstr "Обновления"
+
+#: theme-selector.py:2981
+#, python-format
+msgid "Updates (%d)"
+msgstr "Обновления (%d)"
+
+#: theme-selector.py:2997
+#, python-format
+msgid "Updated %(a)d of %(b)d items."
+msgstr "Обновлено элементов: %(a)d из %(b)d."
+
+#: theme-selector.py:3008
+#, python-format
+msgid "Updating %s ..."
+msgstr "Обновление %s ..."
+
+#: theme-selector.py:3014
+#, python-format
+msgid "Error updating %(n)s: %(e)s"
+msgstr "Ошибка при обновлении %(n)s: %(e)s"
+
+#: theme-selector.py:3019
+#, python-format
+msgid "Skipped %s: the new version conflicts with an existing item."
+msgstr "Пропущено %s: новая версия конфликтует с существующим элементом."
+
+#: theme-selector.py:3051
+msgid "Double-click a theme (or press Apply) to use it."
+msgstr "Дважды щёлкните тему (или нажмите «Применить»), чтобы использовать её."
+
+#: theme-selector.py:3087
+msgid "Language:"
+msgstr "Язык:"
+
+#: theme-selector.py:3088
+msgid "System language (automatic)"
+msgstr "Язык системы (автоматически)"
+
+#: theme-selector.py:3102
+msgid "Restart now to apply the new language?"
+msgstr "Перезапустить сейчас, чтобы применить новый язык?"
+
+#: theme-selector.py:3137
+msgid "Nothing to apply."
+msgstr "Нечего применять."
+
+#: theme-selector.py:3148
+msgid "Themes rescanned."
+msgstr "Темы пересканированы."
+
+#: theme-selector.py:3186
+msgid "Please type a name for the theme."
+msgstr "Введите название темы."
+
+#: theme-selector.py:3196
+#, python-format
+msgid "Saved global theme '%s' in ~/.themes"
+msgstr "Глобальная тема «%s» сохранена в ~/.themes"

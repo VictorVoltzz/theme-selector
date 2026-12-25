@@ -1,0 +1,529 @@
+# Theme Selector - 简体中文 translation
+msgid ""
+msgstr ""
+"Project-Id-Version: theme-selector\n"
+"Language: zh_CN\n"
+"X-Native-Name: 简体中文\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: theme-selector.py:197
+msgid "Theme Selector"
+msgstr "主题选择器"
+
+#: theme-selector.py:198
+msgid "Browse, preview and apply desktop themes"
+msgstr "浏览、预览并应用桌面主题"
+
+#: theme-selector.py:1117
+msgid "No Openbox rc.xml found"
+msgstr "未找到 Openbox 的 rc.xml"
+
+#: theme-selector.py:1122
+msgid "Could not find the <theme> block in rc.xml"
+msgstr "在 rc.xml 中找不到 <theme> 块"
+
+#: theme-selector.py:1191
+#, python-format
+msgid "Openbox theme: %s"
+msgstr "Openbox 主题：%s"
+
+#: theme-selector.py:1226
+msgid "Qt6 apps follow ~/.config/kdeglobals (colors, icons) through the KDE platform theme plugin. Install: sudo apt install plasma-integration"
+msgstr "Qt6 应用通过 KDE 平台主题插件遵循 ~/.config/kdeglobals（颜色、图标）。安装：sudo apt install plasma-integration"
+
+#: theme-selector.py:1227
+msgid "Install: sudo apt install kvantum qt5-style-kvantum qt6-style-kvantum (package names may vary by distro)"
+msgstr "安装：sudo apt install kvantum qt5-style-kvantum qt6-style-kvantum（软件包名称可能因发行版而异）"
+
+#: theme-selector.py:1229
+msgid "Install: sudo apt install qt6ct. Note: qt6ct only applies to Qt6 apps."
+msgstr "安装：sudo apt install qt6ct。注意：qt6ct 仅适用于 Qt6 应用。"
+
+#: theme-selector.py:1230
+msgid "Install: sudo apt install qt5ct. Note: qt5ct only applies to Qt5 apps."
+msgstr "安装：sudo apt install qt5ct。注意：qt5ct 仅适用于 Qt5 应用。"
+
+#: theme-selector.py:1231
+msgid "Union is KDE's newer Qt style; it needs a recent KDE Plasma 6 / Qt6 style plugin installed."
+msgstr "Union 是 KDE 较新的 Qt 样式；需要安装较新的 KDE Plasma 6 / Qt6 样式插件。"
+
+#: theme-selector.py:1291
+#, python-format
+msgid "Qt method: %s"
+msgstr "Qt 方式：%s"
+
+#: theme-selector.py:1314
+msgid "Waiting for authorization to update /etc/environment..."
+msgstr "正在等待授权以更新 /etc/environment..."
+
+#: theme-selector.py:1315
+msgid "Log out and back in so every app picks up the new variables."
+msgstr "请注销后重新登录，以使所有应用获取新的环境变量。"
+
+#: theme-selector.py:1324
+#, python-format
+msgid "Kvantum theme: %s"
+msgstr "Kvantum 主题：%s"
+
+#: theme-selector.py:1330
+#, python-format
+msgid "Color scheme not found: %s"
+msgstr "未找到配色方案：%s"
+
+#: theme-selector.py:1341
+#, python-format
+msgid "Color scheme: %s"
+msgstr "配色方案：%s"
+
+#: theme-selector.py:1372
+#, python-format
+msgid "Skipped %(kind)s: '%(name)s' is not installed"
+msgstr "已跳过 %(kind)s：未安装“%(name)s”"
+
+#: theme-selector.py:1385
+#, python-format
+msgid "Global theme '%s' applied."
+msgstr "已应用全局主题“%s”。"
+
+#: theme-selector.py:1401
+#, python-format
+msgid "A theme named '%s' already exists and was not created by Theme Selector."
+msgstr "已存在名为“%s”的主题，且不是由 Theme Selector 创建的。"
+
+#: theme-selector.py:1624
+msgid "Download is too large"
+msgstr "下载文件过大"
+
+#: theme-selector.py:1638
+msgid "Archive is too large"
+msgstr "压缩包过大"
+
+#: theme-selector.py:1642
+msgid "Unsafe path in archive"
+msgstr "压缩包中包含不安全的路径"
+
+#: theme-selector.py:1687
+msgid "This file needs 'zstd' installed (sudo apt install zstd)"
+msgstr "此文件需要安装 'zstd'（sudo apt install zstd）"
+
+#: theme-selector.py:1690
+msgid "Could not decompress the file"
+msgstr "无法解压该文件"
+
+#: theme-selector.py:1695
+msgid "This file needs 7-Zip installed (sudo apt install 7zip)"
+msgstr "此文件需要安装 7-Zip（sudo apt install 7zip）"
+
+#: theme-selector.py:1697
+msgid "Could not extract the file"
+msgstr "无法提取该文件"
+
+#: theme-selector.py:1699
+msgid "Unsupported file format"
+msgstr "不支持的文件格式"
+
+#: theme-selector.py:1769
+msgid "No valid theme was found inside the download"
+msgstr "在下载内容中未找到有效的主题"
+
+#: theme-selector.py:1927
+msgid "Nothing found."
+msgstr "未找到任何内容。"
+
+#: theme-selector.py:2073
+msgid "Zoom"
+msgstr "放大"
+
+#: theme-selector.py:2184
+msgid "Search themes..."
+msgstr "搜索主题..."
+
+#: theme-selector.py:2189
+msgid "Rescan installed themes"
+msgstr "重新扫描已安装的主题"
+
+#: theme-selector.py:2195
+msgid "Thumbnail size"
+msgstr "缩略图大小"
+
+#: theme-selector.py:2208
+msgid "Get more..."
+msgstr "获取更多..."
+
+#: theme-selector.py:2209
+msgid "Browse and download themes from opendesktop.org"
+msgstr "浏览并从 opendesktop.org 下载主题"
+
+#: theme-selector.py:2221
+msgid "Apply"
+msgstr "应用"
+
+#: theme-selector.py:2234
+#, python-format
+msgid "Selected: %s"
+msgstr "已选择：%s"
+
+#: theme-selector.py:2318
+msgid "Select an item first."
+msgstr "请先选择一项。"
+
+#: theme-selector.py:2329
+msgid "Global"
+msgstr "全局"
+
+#: theme-selector.py:2330
+msgid "Save current look as global theme..."
+msgstr "将当前外观保存为全局主题..."
+
+#: theme-selector.py:2337
+msgid "QT"
+msgstr "QT"
+
+#: theme-selector.py:2341
+msgid "Qt theme is defined by:"
+msgstr "Qt 主题由以下方式决定："
+
+#: theme-selector.py:2352
+msgid "Open Kvantum Manager"
+msgstr "打开 Kvantum Manager"
+
+#: theme-selector.py:2363
+msgid "Keep the native style inside KDE Plasma sessions"
+msgstr "在 KDE Plasma 会话中保留原生样式"
+
+#: theme-selector.py:2364
+msgid "Also write to /etc/environment (asks for your password; most compatible)"
+msgstr "同时写入 /etc/environment（需要输入密码；兼容性最好）"
+
+#: theme-selector.py:2365
+msgid "Sync the icon theme chosen in the Icons tab with kdeglobals / qt5ct / qt6ct"
+msgstr "将“图标”标签页中选择的图标主题同步到 kdeglobals / qt5ct / qt6ct"
+
+#: theme-selector.py:2398
+#, python-format
+msgid "Installed%s."
+msgstr "已安装%s。"
+
+#: theme-selector.py:2401
+msgid "Not found. "
+msgstr "未找到。 "
+
+#: theme-selector.py:2404
+#, python-format
+msgid "Open QT%sct Settings"
+msgstr "打开 QT%sct 设置"
+
+#: theme-selector.py:2419
+#, python-format
+msgid "Method: %s (press Apply)"
+msgstr "方式：%s（请点击“应用”）"
+
+#: theme-selector.py:2437
+msgid "/etc/environment updated."
+msgstr "/etc/environment 已更新。"
+
+#: theme-selector.py:2437
+msgid "/etc/environment was not changed."
+msgstr "/etc/environment 未被更改。"
+
+#: theme-selector.py:2456
+msgid "Cursors"
+msgstr "光标"
+
+#: theme-selector.py:2460
+msgid "Cursor size:"
+msgstr "光标大小："
+
+#: theme-selector.py:2500
+msgid "Save current look as global theme"
+msgstr "将当前外观保存为全局主题"
+
+#: theme-selector.py:2503
+msgid "Cancel"
+msgstr "取消"
+
+#: theme-selector.py:2504
+msgid "Save"
+msgstr "保存"
+
+#: theme-selector.py:2512
+msgid "Theme name"
+msgstr "主题名称"
+
+#: theme-selector.py:2513
+msgid "Name"
+msgstr "名称"
+
+#: theme-selector.py:2515
+msgid "What should this theme contain?"
+msgstr "此主题应包含哪些内容？"
+
+#: theme-selector.py:2519
+msgid "Icons"
+msgstr "图标"
+
+#: theme-selector.py:2538
+msgid "Preview image"
+msgstr "预览图"
+
+#: theme-selector.py:2549
+msgid "Drop an image here, choose a file or take a screenshot. Without one, a mockup is generated."
+msgstr "将图片拖放到此处、选择文件或截取屏幕。若不提供图片，将自动生成示意图。"
+
+#: theme-selector.py:2553
+msgid "Take screenshot"
+msgstr "截取屏幕"
+
+#: theme-selector.py:2555
+msgid "Choose image..."
+msgstr "选择图片..."
+
+#: theme-selector.py:2589
+#, python-format
+msgid "Could not load image: %s"
+msgstr "无法加载图片：%s"
+
+#: theme-selector.py:2597
+msgid "Choose image"
+msgstr "选择图片"
+
+#: theme-selector.py:2598
+msgid "Open"
+msgstr "打开"
+
+#: theme-selector.py:2600
+msgid "Images"
+msgstr "图片"
+
+#: theme-selector.py:2620
+msgid "Could not capture the screen (install gnome-screenshot, scrot or grim)."
+msgstr "无法截取屏幕（请安装 gnome-screenshot、scrot 或 grim）。"
+
+#: theme-selector.py:2632
+msgid "Newest"
+msgstr "最新"
+
+#: theme-selector.py:2632
+msgid "Alphabetical"
+msgstr "按字母顺序"
+
+#: theme-selector.py:2632
+msgid "Highest rated"
+msgstr "评分最高"
+
+#: theme-selector.py:2632
+msgid "Most downloads"
+msgstr "下载最多"
+
+#: theme-selector.py:2655
+#, python-format
+msgid "by %s"
+msgstr "作者：%s"
+
+#: theme-selector.py:2668
+#, python-format
+msgid "%s downloads"
+msgstr "%s 次下载"
+
+#: theme-selector.py:2670
+#, python-format
+msgid "score %s"
+msgstr "评分 %s"
+
+#: theme-selector.py:2672
+#, python-format
+msgid "updated %s"
+msgstr "更新于 %s"
+
+#: theme-selector.py:2688
+msgid "Open page"
+msgstr "打开页面"
+
+#: theme-selector.py:2707
+msgid "Update"
+msgstr "更新"
+
+#: theme-selector.py:2709
+msgid "Reinstall"
+msgstr "重新安装"
+
+#: theme-selector.py:2730
+#, python-format
+msgid "Get more: %s"
+msgstr "获取更多：%s"
+
+#: theme-selector.py:2749
+#, python-format
+msgid "Contacting %s ..."
+msgstr "正在连接 %s ..."
+
+#: theme-selector.py:2760
+msgid "Search on opendesktop.org..."
+msgstr "在 opendesktop.org 上搜索..."
+
+#: theme-selector.py:2778
+msgid "Load more"
+msgstr "加载更多"
+
+#: theme-selector.py:2782
+msgid "Browse"
+msgstr "浏览"
+
+#: theme-selector.py:2789
+#, python-format
+msgid "Could not reach the server: %s"
+msgstr "无法连接到服务器：%s"
+
+#: theme-selector.py:2793
+#, python-format
+msgid "No matching category was found on the server for this tab. Available: %s. You can set the IDs by hand in ~/.config/theme-selector/config.json (ocs_categories)."
+msgstr "在服务器上未找到与此标签页匹配的分类。可用分类：%s。您可以在 ~/.config/theme-selector/config.json（ocs_categories）中手动设置 ID。"
+
+#: theme-selector.py:2813
+msgid "Searching..."
+msgstr "正在搜索..."
+
+#: theme-selector.py:2821
+#, python-format
+msgid "Search failed: %s"
+msgstr "搜索失败：%s"
+
+#: theme-selector.py:2831
+#, python-format
+msgid "Showing %(a)d of %(b)d"
+msgstr "显示 %(a)d / %(b)d"
+
+#: theme-selector.py:2838
+#, python-format
+msgid "Error: %s"
+msgstr "错误：%s"
+
+#: theme-selector.py:2841
+msgid "Choose a file to install"
+msgstr "选择要安装的文件"
+
+#: theme-selector.py:2842
+msgid "Install"
+msgstr "安装"
+
+#: theme-selector.py:2845
+#, python-format
+msgid "'%s' has several downloads:"
+msgstr "“%s”有多个下载文件："
+
+#: theme-selector.py:2864
+msgid "Item not found"
+msgstr "未找到该项目"
+
+#: theme-selector.py:2867
+msgid "This item has no downloadable file."
+msgstr "此项目没有可下载的文件。"
+
+#: theme-selector.py:2875
+#, python-format
+msgid "Downloading %s ..."
+msgstr "正在下载 %s ..."
+
+#: theme-selector.py:2894
+msgid "Replace existing items?"
+msgstr "要替换现有项目吗？"
+
+#: theme-selector.py:2895
+#, python-format
+msgid "These already exist in %(dir)s and were not installed by Theme Selector:\n%(names)s"
+msgstr "以下项目已存在于 %(dir)s 中，且不是由 Theme Selector 安装的：\n%(names)s"
+
+#: theme-selector.py:2902
+msgid "Installation cancelled."
+msgstr "安装已取消。"
+
+#: theme-selector.py:2904
+#, python-format
+msgid "Installing %s ..."
+msgstr "正在安装 %s ..."
+
+#: theme-selector.py:2915
+#, python-format
+msgid "Installed %(name)s in %(dir)s"
+msgstr "已将 %(name)s 安装到 %(dir)s"
+
+#: theme-selector.py:2917
+#, python-format
+msgid "Installed: %s"
+msgstr "已安装：%s"
+
+#: theme-selector.py:2932
+msgid "Update all"
+msgstr "全部更新"
+
+#: theme-selector.py:2934
+msgid "Update selected"
+msgstr "更新所选项"
+
+#: theme-selector.py:2936
+msgid "Check again"
+msgstr "重新检查"
+
+#: theme-selector.py:2942
+msgid "Updates"
+msgstr "更新"
+
+#: theme-selector.py:2981
+#, python-format
+msgid "Updates (%d)"
+msgstr "更新（%d）"
+
+#: theme-selector.py:2997
+#, python-format
+msgid "Updated %(a)d of %(b)d items."
+msgstr "已更新 %(a)d / %(b)d 项。"
+
+#: theme-selector.py:3008
+#, python-format
+msgid "Updating %s ..."
+msgstr "正在更新 %s ..."
+
+#: theme-selector.py:3014
+#, python-format
+msgid "Error updating %(n)s: %(e)s"
+msgstr "更新 %(n)s 时出错：%(e)s"
+
+#: theme-selector.py:3019
+#, python-format
+msgid "Skipped %s: the new version conflicts with an existing item."
+msgstr "已跳过 %s：新版本与现有项目冲突。"
+
+#: theme-selector.py:3051
+msgid "Double-click a theme (or press Apply) to use it."
+msgstr "双击主题（或点击“应用”）即可使用。"
+
+#: theme-selector.py:3087
+msgid "Language:"
+msgstr "语言："
+
+#: theme-selector.py:3088
+msgid "System language (automatic)"
+msgstr "系统语言（自动）"
+
+#: theme-selector.py:3102
+msgid "Restart now to apply the new language?"
+msgstr "现在重启以应用新语言吗？"
+
+#: theme-selector.py:3137
+msgid "Nothing to apply."
+msgstr "没有可应用的内容。"
+
+#: theme-selector.py:3148
+msgid "Themes rescanned."
+msgstr "主题已重新扫描。"
+
+#: theme-selector.py:3186
+msgid "Please type a name for the theme."
+msgstr "请输入主题名称。"
+
+#: theme-selector.py:3196
+#, python-format
+msgid "Saved global theme '%s' in ~/.themes"
+msgstr "全局主题“%s”已保存到 ~/.themes"
