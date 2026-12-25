@@ -3200,8 +3200,8 @@ class ThemeSelector(Gtk.Window):
 CUR_SIZE = 24
 
 
-APP_ICON = "theme-selector"
-APP_ICON_FALLBACKS = ("theme-selector", "preferences-desktop-theme", "preferences-desktop-appearance", "preferences-desktop-wallpaper",
+APP_ICON = "cs-themes"
+APP_ICON_FALLBACKS = ("cs-themes", "theme-selector", "preferences-desktop-theme", "preferences-desktop-appearance", "preferences-desktop-wallpaper",
                       "preferences-desktop", "preferences-system")
 
 
